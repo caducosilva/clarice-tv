@@ -19,11 +19,11 @@ TV aberta brasileira no celular e na TV Box, feita para quem não quer aprender 
 
 ## Instalar
 
-1. No aparelho, abra o link acima e toque em `CLARICE_TV_1.3.1.apk`.
+1. No aparelho, abra o link acima e toque em `CLARICE_TV_1.4.0.apk`.
 2. O Android pergunta se pode instalar aplicativos do navegador. Permita.
 3. Abra o **Clarice TV**.
 
-Quem tem a versão 1.3.0 ou anterior precisa instalar a 1.3.1 à mão, uma única vez. As próximas chegam sozinhas.
+Quem tem a versão 1.3.0 ou anterior precisa instalar a versão atual à mão, uma única vez. As próximas chegam sozinhas.
 
 ## Usar
 
@@ -31,6 +31,7 @@ Quem tem a versão 1.3.0 ou anterior precisa instalar a 1.3.1 à mão, uma únic
 | :-- | :-- |
 | Toque no canal para assistir | Setas escolhem, **OK** entra |
 | Deslize para ver a lista | Cima e baixo trocam de canal |
+| Deite o aparelho para ver em tela cheia | **OK** abre a lista de canais |
 | **Voltar** retorna aos canais | O número digitado vai direto ao canal |
 
 ## Como funciona
@@ -74,6 +75,7 @@ Nenhum vídeo é hospedado aqui. A lista aponta para endereços públicos de ter
 
 | Versão | Data | Mudança |
 | :-- | :-- | :-- |
+| 1.4.0 | 27/12/2026 | Celular com tela nova: canais em lista com o programa do momento, controles fora da imagem e outros canais embaixo do vídeo |
 | 1.3.1 | 26/12/2026 | Canais e aplicativo passam a se atualizar por este repositório |
 | 1.3.0 | 26/12/2026 | Visual novo, letra maior e canais testados de novo |
 
